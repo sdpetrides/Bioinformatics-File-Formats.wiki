@@ -1,4 +1,4 @@
-# Welcome to the Bioinformatics File Formats wiki!
+# Welcome to the Bioinformatics File Formats wiki
 
 Use this wiki as a learning tool or quick reference for various Bioinformatics file formats.
 
