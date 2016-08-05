@@ -13,7 +13,9 @@ The FASTA format is separated into two elements: description and sequence. The e
 ## Description
 Also known as a header, the description provides a unique identifier for the sequence. Without it, there would be no way to distinguish two sequences, aside from the sequences themselves. To distinguish it from the sequence, it always begins with a `>` character. The maximum number of characters in the description is 80; this is for display format purposes.
 
-When the sequence is aligned to a reference database through a tool like BLAST, the header becomes structured and there are additional rules it must follow. The header now consists of the sequence identifier or SeqID, the reference genome, mapped loci, a whitespace character, and an informal but concise description of the sequence. The SeqIDs are specific to the database of origin; the specifications can be found [here](http://www.ncbi.nlm.nih.gov/books/NBK21097/table/A632/?report=objectonly). This informal description can include the organism of origin, gene name, chromosome, etc.
+When the sequence is aligned to a reference database through a tool like BLAST, the header becomes structured and there are additional rules it must follow. The header now consists of the sequence identifier or SeqID, the reference genome, mapped loci, a whitespace character, and an informal but concise description of the sequence. 
+
+The SeqIDs are specific to the database of origin; the specifications can be found [here](http://www.ncbi.nlm.nih.gov/books/NBK21097/table/A632/?report=objectonly). This informal description can include the organism of origin, gene name, chromosome, etc.
 
 ###Examples
 
