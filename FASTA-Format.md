@@ -35,5 +35,22 @@ There are no whitespace characters until after the loci. This is done for so tha
 ## Sequence
 The sequence most commonly encodes nucleotides or amino acids with each character in the sequence referring to one nucleotide or amino acid. Therefore, each combination of nucleotides and each amino acid must have a single corresponding character for proper representation.
 
-- [Nucleotide Single-Character Encoding](../single-letter-encoding/Nucleotide-Single-Letter-Encoding)
-- [Amino Acid Single-Character Encoding](../single-letter-encoding/Amino-Acid-Single-Letter-Encoding)
+- [Nucleotide Single-Character Encoding](../Nucleotide-Single-Letter-Encoding)
+- [Amino Acid Single-Character Encoding](../Amino-Acid-Single-Letter-Encoding)
+
+Similar to the description, the sequence should only have 80 characters on one line.
+
+### Example
+```
+ATTGTCGCCGTGCCGTGTGCCGTGTACCAGCGCGAGCGAGCTCCGCCTCTAAAAGAGAAGATTCAGCGAT
+ACGCTACGCTAGAGTCAGCTAGCCTAGCGTTGATCGATCCGATCGATCCGCGCGATAGATCCGACCTAGA
+ACGCTAAGCTCGAGCCTAGCTCGA
+```
+The sequence is greater than 80 characters and is thus separated by `'\n'` characters so that each line is under the maximum.
+
+#Example FASTA
+```
+>gi|133892046|ref|NM_013641.2|:1-160 Mus musculus prostaglandin E receptor 1 (subtype EP1) (Ptger1), mRNA
+ATTCAGAGAACCTCAGTCCTTGGCGGGAAGGAGCTGGGCCCAGTTGCCCTGACTGTTGCCAGCAGTTTTGCCCACTCAAG
+GCTCCCAGCCCCAGAGAGCAGACATGCATGGGGTGGAGCAGCCCCTGGAGGCCAGTGAAGTGCGGGTGGAGGCGGCACGG
+```
