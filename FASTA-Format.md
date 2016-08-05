@@ -35,54 +35,5 @@ There are no whitespace characters until after the loci. This is done for so tha
 ## Sequence
 The sequence most commonly encodes nucleotides or amino acids with each character in the sequence referring to one nucleotide or amino acid. Therefore, each combination of nucleotides and each amino acid must have a single corresponding character for proper representation.
 
-Nucleotide Single-Character Encoding
-
-|Nucleotide|Encoding Character|Alignment|
-|---|---|---|
-| A | A | A |
-|C|C|C|
-|G|G|G|
-|T|T|T|
-|U|U|U|
-|A, C|M (amino)|N|
-|A, G|R (purine)|N|
-|A, T|W (weak)|N|
-|C, G|S (strong)|N|
-|C, T|Y (pyrimidine)|N|
-|G, T|K (keto)|N|
-|A,C,G|V (not T)|N|
-|A,C,T|H (not G)|N|
-|A,G,T|D (not C)|N|
-|C,G,T|B (not A)|N|
-|A,C,G,T|N (any nucleotide)|N|
-
-|Encoding Character|Amino Acid|
----|---
-A|Alanine
-B|Aspartic acid (D) or Asparagine (N)
-C|Cysteine
-D|Aspartic acid
-E|Glutamic acid
-F|Phenylalanine
-G|Glycine
-H|Histidine
-I|Isoleucine
-J|Leucine (L) or Isoleucine (I)
-K|Lysine
-L|Leucine
-M|Methionine
-N|Asparagine
-O|Pyrrolysine
-P|Proline
-Q|Glutamine
-R|Arginine
-S|Serine
-T|Threonine
-U|Selenocysteine
-V|Valine
-W|Tryptophan
-Y|Tyrosine
-Z|Glutamic acid (E) or Glutamine (Q)
-X|any
-*|translation stop
--|gap of indeterminate length
+- [Nucleotide Single-Character Encoding](../single-letter-encoding/Nucleotide-Single-Letter-Encoding)
+- [Amino Acid Single-Character Encoding](../single-letter-encoding/Amino-Acid-Single-Letter-Encoding)
